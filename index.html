@@ -24,7 +24,7 @@
   .lock{position:relative;min-height:100dvh;display:grid;place-items:center;
     padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
     overflow:hidden;background:#07090F}
-  .lock-art{position:absolute;inset:0;background:url("icons/booe-lock.webp") 72% 24%/cover no-repeat;opacity:.58;pointer-events:none;
+  .lock-art{position:absolute;inset:0;background:url("icons/booe-lock.webp") 84% 22%/cover no-repeat;opacity:.76;pointer-events:none;
     filter:saturate(1.12) contrast(1.04)}
   .lock::before{content:"";position:absolute;inset:0;pointer-events:none;
     background:
@@ -62,7 +62,8 @@
   .err{margin-top:10px;min-height:18px;font-size:13px;color:#FF5C7A;font-weight:500}
   .fan{margin-top:10px;font-size:11px;color:#4E5D78}
   .ver{margin-top:6px;font:500 10.5px/1 "JetBrains Mono",monospace;color:#3E4B63;letter-spacing:.04em}
-  @media (max-width:640px){.lock-art{background-position:62% 18%;opacity:.48}}
+  @media (min-width:960px){.lock{justify-items:start;padding-left:clamp(48px,11vw,160px)}.lock::before{background:linear-gradient(90deg,rgba(7,9,15,.92) 0%,rgba(7,9,15,.72) 38%,rgba(7,9,15,.14) 72%,rgba(7,9,15,.35) 100%),linear-gradient(180deg,rgba(7,9,15,.12) 0%,rgba(7,9,15,.78) 100%)}}
+  @media (max-width:640px){.lock-art{background-position:64% 16%;opacity:.56}}
   @media (prefers-reduced-motion:reduce){.box{animation:none}button{transition:none}}
 </style>
 </head>
@@ -87,9 +88,9 @@
     <div class="note">Auto-locks when closed or left in background.</div>
     <div class="err" id="err" role="alert"></div>
     <div class="fan">Personal trading desk · Booelievers art tribute · not affiliated with BOOE</div>
-    <div class="ver" id="ver">Web 1dce8e38</div>
+    <div class="ver" id="ver">Web 042ed27d</div>
   </form>
 </div>
-<script src="loader.js?v=1dce8e38"></script>
+<script src="loader.js?v=042ed27d"></script>
 </body>
 </html>
