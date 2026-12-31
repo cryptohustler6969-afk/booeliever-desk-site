@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CryptoHustler6969 · Trading Desk</title>
-<meta name="theme-color" content="#050b2a">
+<meta name="theme-color" content="#060914">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <link rel="manifest" href="manifest.webmanifest">
@@ -18,57 +18,70 @@
 <style>
   @font-face{font-family:"Cinzel";src:url("fonts/cinzel-var-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}
   @font-face{font-family:"Inter";src:url("fonts/inter-var-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-  html,body{margin:0;min-height:100%;color:#f3f6ff;font:15px/1.5 "Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#050b2a}
-  .lock{position:relative;min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box;overflow:hidden;
-    background:radial-gradient(70vmax 50vmax at 50% -10%,rgba(255,206,120,.30),rgba(255,160,80,.08) 45%,transparent 70%),linear-gradient(180deg,#050b2a,#0a1a52 60%,#1d2766)}
-  .lock::before{content:"";position:absolute;left:50%;top:-20vh;width:160vmax;height:160vmax;transform:translateX(-50%);opacity:.2;pointer-events:none;
-    background:repeating-conic-gradient(from 160deg at 50% 0%,rgba(255,214,130,.6) 0deg 1.2deg,transparent 1.2deg 7deg);
-    -webkit-mask:radial-gradient(closest-side at 50% 0%,#000,transparent 55%);mask:radial-gradient(closest-side at 50% 0%,#000,transparent 55%)}
-  .lock::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-size:480px 480px;
-    background-image:radial-gradient(1px 1px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 70% 10%,#e6f2ff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 84% 34%,#ffe0a0 50%,transparent 51%),radial-gradient(1px 1px at 30% 60%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 58% 82%,#e6f2ff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 8% 88%,#bfe0ff 50%,transparent 51%)}
-  .box{position:relative;z-index:1;width:100%;max-width:370px;background:linear-gradient(180deg,rgba(20,40,110,.62),rgba(8,20,64,.62));border:1px solid rgba(140,200,255,.22);border-radius:22px;padding:30px 24px 26px;box-sizing:border-box;text-align:center;
-    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 20px 70px rgba(2,6,22,.6),0 0 40px rgba(74,163,255,.15)}
-  .box img.logo{display:block;margin:0 auto;border-radius:28px;filter:drop-shadow(0 0 26px rgba(255,190,90,.45))}
-  h1{font-family:"Cinzel",Georgia,serif;font-weight:700;letter-spacing:1.5px;font-size:22px;margin:16px 0 2px;background:linear-gradient(90deg,#ffe3a3,#fff6dc 50%,#ffc46d);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .sub2{color:#8cc8ff;font-size:12px;letter-spacing:1.5px;margin:0 0 8px}
-  .tag{font-family:"Cinzel",Georgia,serif;color:#ffd98a;letter-spacing:1.5px;font-size:13px;margin:0 0 6px;text-shadow:0 0 14px rgba(74,163,255,.5)}
-  p{color:#a8b8dc;margin:0 0 18px;font-size:13px}
-  .owner{display:flex;align-items:center;justify-content:center;gap:9px;margin:10px 0 14px;font-size:13px;font-weight:600;color:#f6e7c1}
-  .owner img{border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px #f2c46d,0 0 12px rgba(242,196,109,.35)}
-  .fan{margin-top:14px;font-size:11px;color:#7487b5}
-  input[type=password]{width:100%;box-sizing:border-box;background:rgba(4,10,34,.75);color:#f3f6ff;border:1px solid rgba(140,200,255,.3);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;min-height:48px;outline:none;transition:.2s}
-  input[type=password]:focus{border-color:#8cc8ff;box-shadow:0 0 0 3px rgba(74,163,255,.2),0 0 18px rgba(74,163,255,.3)}
-  label{display:flex;gap:8px;align-items:center;justify-content:flex-start;color:#a8b8dc;font-size:13px;margin:12px 2px}
-  input[type=checkbox]{accent-color:#f2b24c}
-  button{width:100%;min-height:48px;background:linear-gradient(90deg,#ffd98a,#f2b24c 55%,#ff9a4a);color:#1a1300;border:0;border-radius:12px;padding:12px;font:inherit;font-weight:650;letter-spacing:.5px;cursor:pointer;box-shadow:0 8px 24px rgba(242,178,76,.35)}
-  button:disabled{opacity:.6;cursor:wait}
-  button.bio{margin-top:10px;background:rgba(74,163,255,.12);color:#cfe6ff;border:1px solid rgba(140,200,255,.45);box-shadow:0 0 18px rgba(74,163,255,.25)}
-  .note{color:#7487b5;font-size:11.5px;margin-top:12px} .err{color:#ff7a93;font-size:13px;min-height:18px;margin-top:10px}
-  .ver{margin-top:8px;font-size:11px;color:#56679a;letter-spacing:.4px;font-variant-numeric:tabular-nums}
-  .lock{padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
-  .lock.turn{animation:turn .45s ease-in forwards}
-  @keyframes turn{to{opacity:0;transform:perspective(1400px) rotateY(12deg) translateX(14px)}}
-  @media (prefers-reduced-motion:reduce){.lock.turn{animation:none}}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;color:#f3f6ff;font:15px/1.5 "Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#060914;-webkit-font-smoothing:antialiased}
+  .lock{position:relative;min-height:100dvh;display:grid;place-items:center;
+    padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
+    overflow:hidden;
+    background:radial-gradient(80vmax 55vmax at 50% -12%,rgba(246,201,107,.22),rgba(100,181,255,.07) 45%,transparent 72%),linear-gradient(180deg,#050814 0%,#080f24 55%,#0b1533 100%)}
+  .lock-art{position:absolute;inset:0;background:url("icons/booe-lock.webp") center 18%/cover no-repeat;opacity:.22;filter:saturate(1.1) contrast(1.06);pointer-events:none;
+    -webkit-mask-image:radial-gradient(ellipse 85% 75% at 50% 28%,#000 20%,transparent 82%);mask-image:radial-gradient(ellipse 85% 75% at 50% 28%,#000 20%,transparent 82%)}
+  .lock::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,rgba(6,9,20,.35) 0%,rgba(6,9,20,.72) 55%,rgba(6,9,20,.95) 100%)}
+  .box{position:relative;z-index:1;width:100%;max-width:380px;
+    background:linear-gradient(180deg,rgba(14,22,48,.82),rgba(8,13,30,.90));
+    border:1px solid rgba(246,201,107,.26);border-radius:24px;padding:30px 24px 24px;text-align:center;
+    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+    box-shadow:0 28px 80px rgba(0,0,0,.68),0 0 0 1px rgba(148,178,255,.08) inset,0 0 50px rgba(246,201,107,.10);
+    animation:lockIn .45s cubic-bezier(.22,1,.36,1) both}
+  @keyframes lockIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+  .logo-ring{width:104px;height:104px;margin:0 auto;border-radius:50%;padding:3px;
+    background:conic-gradient(from 180deg,#f6c96b,#fff1c2,#c8922d,#f6c96b);
+    box-shadow:0 0 32px rgba(246,201,107,.35),0 10px 24px rgba(0,0,0,.5)}
+  .box img.logo{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;background:#060914}
+  h1{font-family:"Cinzel",Georgia,serif;font-weight:700;letter-spacing:1.4px;font-size:21px;margin:16px 0 4px;
+    background:linear-gradient(90deg,#ffe4a8,#fff8e3 48%,#f0b857);-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance}
+  .sub2{color:#8dc6ff;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 6px;font-weight:600}
+  .tag{font-family:"Cinzel",Georgia,serif;color:#f6c96b;letter-spacing:1.4px;font-size:12.5px;margin:0 0 14px;opacity:.92}
+  p{color:#9aaac9;margin:0 0 16px;font-size:13px;text-wrap:pretty}
+  input[type="password"]{width:100%;min-height:48px;padding:12px 15px;border-radius:14px;border:1px solid rgba(148,178,255,.22);
+    background:rgba(5,9,22,.78);color:#f3f6ff;font:16px/1.3 "Inter",sans-serif;outline:none;transition:border-color .18s,box-shadow .18s}
+  input[type="password"]:focus{border-color:#f6c96b;box-shadow:0 0 0 3px rgba(246,201,107,.18)}
+  input[type="password"]::placeholder{color:#66789c}
+  button{width:100%;min-height:48px;border:0;border-radius:14px;font:600 15px/1 "Inter",sans-serif;cursor:pointer;
+    transition:transform .14s cubic-bezier(.22,1,.36,1),box-shadow .18s,opacity .18s;-webkit-tap-highlight-color:transparent}
+  button:active{transform:scale(.97)}
+  #unlock{background:linear-gradient(135deg,#f6c96b,#e2a336);color:#090d1a;box-shadow:0 8px 24px rgba(246,201,107,.28)}
+  #unlock:hover{box-shadow:0 10px 30px rgba(246,201,107,.42)}
+  #unlock:disabled{opacity:.6;cursor:wait}
+  .bio{margin-top:10px;background:rgba(100,181,255,.12);color:#cfe6ff;border:1px solid rgba(100,181,255,.30)}
+  .bio:hover{background:rgba(100,181,255,.18)}
+  .note{margin-top:14px;font-size:11.5px;color:#7d8eb3}
+  .err{margin-top:10px;min-height:18px;font-size:13px;color:#ff6b86;font-weight:500}
+  .fan{margin-top:12px;font-size:11px;color:#627398}
+  .ver{margin-top:6px;font-size:10.5px;color:#4a5a7d;letter-spacing:.8px;font-variant-numeric:tabular-nums}
+  @media (prefers-reduced-motion:reduce){.box{animation:none}button{transition:none}}
 </style>
 </head>
 <body>
 <div class="lock" id="lock">
+  <div class="lock-art" aria-hidden="true"></div>
   <form class="box" id="lock-form" autocomplete="on">
-    <img src="icons/logo-256.png" alt="CryptoHustler6969 logo" width="120" height="120" class="logo">
+    <div class="logo-ring"><img src="icons/logo-256.png" alt="CryptoHustler6969 logo" width="98" height="98" class="logo"></div>
     <h1>CryptoHustler6969</h1>
-    <div class="sub2">Trading Desk · Chapters, not tickers 📖⟠</div>
-    <div class="tag">And so it begins… 📜🐸</div>
-    <p id="lock-msg">Private. Enter the password to unlock.</p>
+    <div class="sub2">Trading Desk · Chapters, not tickers</div>
+    <div class="tag">And so it begins… 📖⟠</div>
+    <p id="lock-msg">Private. Enter your password to unlock.</p>
     <input type="text" name="username" value="booeliever" autocomplete="username" hidden>
     <input type="password" id="pw" autocomplete="current-password" placeholder="Password" required autofocus style="margin-bottom:12px">
-    <button id="unlock" type="submit">Unlock</button>
+    <button id="unlock" type="submit">Unlock Desk</button>
     <button id="bio-btn" class="bio" type="button" hidden>☝ Unlock with fingerprint</button>
-    <div class="note">Locks itself when you close or leave the app.</div>
+    <div class="note">Auto-locks when you close or leave the app.</div>
     <div class="err" id="err" role="alert"></div>
-    <div class="fan">Fan-made Book of Ethereum theme · not affiliated with BOOE</div>
-    <div class="ver" id="ver">Web 178fdf11</div>
+    <div class="fan">Personal trading desk · Booelievers art tribute · not affiliated with BOOE</div>
+    <div class="ver" id="ver">Web 71dbaf65</div>
   </form>
 </div>
-<script src="loader.js?v=178fdf11"></script>
+<script src="loader.js?v=71dbaf65"></script>
 </body>
 </html>
